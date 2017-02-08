@@ -7,5 +7,5 @@ Il vous suffit d'**entrer les identifiants et mot de passe administrateur** et *
 
 Voilà ! J'espère que ce tutoriel vous aura été utile, et pas trop complexe à mettre en oeuvre.
 
-Bonne jo***urnée !
+Bonne journée !
 
